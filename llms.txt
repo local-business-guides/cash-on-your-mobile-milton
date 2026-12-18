@@ -48,4 +48,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/cash-on-your-mobile-milton/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/cash-on-your-mobile-milton/news/rss.xml)
-- [Main resource site](https://cash-mobile-milton-guide-1031.localbusinesses1.chatgpt.site/news/2026-11-19-cash-on-your-mobile-publishes-new-guide-to-personal-loans-in/affordable-personal-loans-milton)
+- [Main resource site](https://cash-mobile-milton-guide-1031.localbusinesses1.chatgpt.site)
